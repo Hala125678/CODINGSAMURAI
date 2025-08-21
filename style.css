@@ -1,0 +1,177 @@
+
+.main
+{
+    height: 100%;
+    width: 100%;
+    background-color: #e24aa3;
+    position: relative;
+
+}
+.nav
+{
+     height: 100%;
+     width:100%;
+     background-color: #e24a84;
+     display:flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 0 3vw;
+}
+
+.nav-part2
+{
+    display:flex;
+    background-color:#e24aa3 ;
+    gap: 4vw;
+}
+
+h1
+{
+    font-size: 1.5vw;
+}
+h2{
+    font-size: 5vw;
+}
+
+.nav i
+{
+    display: block;
+    font-size: 2vw;
+    flex-wrap: 600;
+}
+.content
+{
+    height: calc(100% - 100px);
+    width: 100%;
+    background-color: #f2f2f2;
+    display: flex;
+    position: relative;
+}
+
+
+.left
+{
+ height: 100%;
+ width: 50%;
+ background-color: #ccc;
+ padding: 100px 120px;
+}
+.left h1
+{
+    font-size: 2vw;
+    line-height: 2.2vw;
+}
+.left span
+{
+    color: #e24a84;
+}
+.left p
+{
+ font-size: 1.5vw;
+ font-weight: 100;
+
+}
+.button
+{
+    font-size: 3vw;
+    padding: 1vw 2vw;
+    background-color: #f2f2f2;
+    color: #e24a84;
+    font-weight: 100;
+
+}
+.content button
+{
+    font-size: 1.5vw;
+    padding: 0.6vw 1.2vw;
+    background-color: #f2f2f2;
+    color: #e24a84;
+    font-weight: 100;
+
+}
+.nav button
+{
+    font-size: 1vw;
+    padding: 1,1vw 2.1vw;
+    background-color: #ccc;
+    color:#e24aa3;
+    font-weight: 100;
+    border-radius: 5px;
+}
+.right
+{
+    height: 100%;
+    width: 50%;
+    background-color: #333;
+}
+
+.right img
+{
+    max-width: 100%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 768px) {
+  .container {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+@media(max-width: 600px)
+{
+    .nav
+    {
+        padding: 0 6vw;
+        background-color: rgb(8, 52, 109);
+        height: 60px;
+    }
+    .nav button
+    {
+      display: none;
+    }
+    .nav i
+    {
+        display: block;
+        font-size: 4vw;
+    }
+    .content
+    {
+        height: calc(100% - 50px);
+        flex-direction: column;
+    }
+    .left
+    {
+        height: 100%
+        width: 45%;
+      background-color: #e24a84;
+    }
+    .right
+    {  
+        height: 100%;
+        width: 55%;
+        background-color: blueviolet;
+    }
+    .left h1
+    {
+        font-size: 10vw;
+        line-height: 10vw
+    }
+    .left p
+    {
+        font-size: 3vw;
+        width: 80%;
+        margin-top: 5vw;
+        margin-bottom: 6vw;
+    }
+
+    .content button
+    {
+      padding: 3vw 8vw;
+      font-size: 2vw;
+      border-radius: 3px;
+      font-weight: 300;
+    }
+    
+
+}
+
